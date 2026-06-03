@@ -1,4 +1,4 @@
-# Encrypton -- Parallel File Encryption System
+# Encrypton - Parallel File Encryption System
 
 A high-performance file encryption and decryption system built in C++ that leverages parallel processing techniques to improve throughput and reduce execution time. The project explores both multiprocessing and multithreading approaches, providing hands-on experience with operating system concepts such as process management, shared memory, synchronization, and concurrent execution.
 
